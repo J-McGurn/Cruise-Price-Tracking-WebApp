@@ -159,5 +159,12 @@
         "cruise_code": "N640",
         "cruise_name": "Unknown",
         "reason": "No matching product in Metadata"
+    },
+    {
+        "timestamp": "2026-12-06T16:57:37.843906",
+        "brand": "princess",
+        "cruise_code": "G649A",
+        "cruise_name": "Southern/Eastern Caribbean Adventurer with Celebration Key",
+        "reason": "No matching cruise in Metadata"
     }
 ]
